@@ -1,0 +1,156 @@
+.products-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f3f6ff 0%, #dee7ff 100%);
+  background-attachment: fixed;
+}
+
+.page-header {
+  text-align: center;
+  padding: 36px 0;
+}
+
+.page-header h1 {
+  font-size: clamp(2rem, 4.4vw, 2.8rem);
+  font-weight: 800;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.page-header p {
+  font-size: 1.1rem;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.filters-panel {
+  background: linear-gradient(145deg, #ffffff 0%, #f7faff 100%);
+  padding: 2rem;
+  border: 1px solid #e0e8f6;
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(30, 41, 59, 0.08);
+  position: sticky;
+  top: 100px;
+}
+
+.filters-panel h5 {
+  font-weight: 700;
+  color: #333;
+  border-bottom: 3px solid #667eea;
+  padding-bottom: 1rem;
+}
+
+.filter-group {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.filter-group:last-child {
+  border-bottom: none;
+}
+
+.filter-group label {
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 0.75rem;
+}
+
+.form-control,
+.form-select {
+  border: 1px solid #dee2e6;
+  border-radius: 5px;
+  padding: 0.6rem 0.75rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.category-filters .form-check {
+  margin-bottom: 0.5rem;
+}
+
+.category-filters .form-check-input {
+  cursor: pointer;
+  border-color: #667eea;
+}
+
+.category-filters .form-check-input:checked {
+  background-color: #667eea;
+  border-color: #667eea;
+}
+
+.products-info {
+  padding: 0.2rem 1rem 0;
+  font-weight: 600;
+}
+
+.pagination {
+  margin-top: 2rem;
+}
+
+.page-link {
+  color: #667eea;
+  border-color: #dee2e6;
+}
+
+.page-link:hover {
+  background-color: #f8f9fa;
+  color: #764ba2;
+}
+
+.page-item.active .page-link {
+  background-color: #667eea;
+  border-color: #667eea;
+}
+
+/* Price Range Slider */
+.form-range {
+  height: 6px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  border: none;
+}
+
+.form-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.4);
+  border: 2px solid white;
+}
+
+.form-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.4);
+  border: 2px solid white;
+}
+
+@media (max-width: 768px) {
+  .filters-panel {
+    position: relative;
+    top: auto;
+    padding: 1.2rem;
+  }
+
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  .products-info {
+    padding: 0;
+  }
+}

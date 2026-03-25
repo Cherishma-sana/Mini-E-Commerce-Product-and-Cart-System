@@ -1,0 +1,30 @@
+.social-links a {
+  transition: color 0.3s ease, transform 0.3s ease;
+  font-weight: 600;
+}
+
+.social-links a:hover {
+  color: #ffc107 !important;
+  transform: translateY(-3px);
+}
+
+footer {
+  margin-top: auto;
+  border-top: 3px solid #2955d8;
+  background: linear-gradient(120deg, #12308f 0%, #2955d8 58%, #1f9d55 100%);
+  color: white;
+}
+
+footer .text-muted {
+  color: rgba(255, 255, 255, 0.82) !important;
+}
+
+@media (max-width: 768px) {
+  footer {
+    text-align: center;
+  }
+
+  .social-links {
+    margin-top: 0.75rem;
+  }
+}

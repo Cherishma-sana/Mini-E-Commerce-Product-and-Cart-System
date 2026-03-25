@@ -1,0 +1,118 @@
+.cart-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f3f6ff 0%, #dde8ff 100%);
+  background-attachment: fixed;
+  padding: 2rem 0;
+}
+
+.empty-cart-container {
+  padding: 4rem 2rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.empty-cart-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.cart-items {
+  background-color: white;
+  border-radius: 10px;
+  padding: 0;
+}
+
+.cart-item {
+  border: 1px solid #e0e8f6;
+  border-radius: 12px;
+  transition: box-shadow 0.3s ease;
+}
+
+.cart-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.quantity-controls {
+  display: flex;
+  gap: 0;
+  align-items: center;
+}
+
+.quantity-controls input {
+  max-width: 60px;
+  text-align: center;
+  border-left: none;
+  border-right: none;
+}
+
+.quantity-controls button {
+  flex: 1;
+  border-radius: 0;
+}
+
+.quantity-controls button:first-child {
+  border-radius: 5px 0 0 5px;
+}
+
+.quantity-controls button:last-child {
+  border-radius: 0 5px 5px 0;
+}
+
+.cart-summary {
+  background: linear-gradient(145deg, #ffffff 0%, #f7faff 100%);
+  border: 1px solid #e0e8f6;
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.09);
+}
+
+.cart-summary .card-title {
+  font-weight: 700;
+  color: #333;
+  border-bottom: 3px solid #667eea;
+  padding-bottom: 1rem;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.summary-row.total {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+@media (max-width: 768px) {
+  .cart-page {
+    padding: 1rem 0;
+  }
+
+  .cart-summary {
+    position: relative !important;
+    top: auto !important;
+    margin-top: 2rem;
+  }
+
+  .quantity-controls {
+    margin: 1rem 0;
+  }
+
+  .cart-item .row {
+    row-gap: 0.75rem;
+  }
+}
